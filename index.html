@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noble Health | Simple daily wellness routines</title>
+<meta name="description" content="Noble Health is a new wellness brand focused on simple daily routines, clean ingredient standards and honest information. Join the waitlist for launch updates.">
+<link rel="canonical" href="https://getnoblehealth.com/">
+<style>
+:root{--bg:#f7f5f0;--ink:#1d2a24;--muted:#55635b;--green:#2f6b4f;--green-d:#234f3b;--card:#ffffff;--line:#e3ded3;--gold:#c9a35b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--green-d)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;font-size:1.15rem;letter-spacing:.02em;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px}
+.logo span.dot{width:12px;height:12px;border-radius:50%;background:var(--green);display:inline-block}
+.nav ul{list-style:none;display:flex;gap:22px;margin:0;padding:0}
+.nav ul a{text-decoration:none;color:var(--muted);font-size:.95rem}
+.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600;border:0;cursor:pointer;font-size:1rem}
+.btn:hover{background:var(--green-d)}
+.hero{padding:64px 0 48px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--green);font-weight:700;margin-bottom:12px}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:0 0 16px}
+h2{font-size:clamp(1.5rem,3.5vw,2.1rem);margin:0 0 12px;line-height:1.2}
+.lead{font-size:1.12rem;color:var(--muted);margin:0 0 26px;max-width:560px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero-actions .link{font-weight:600}
+.hero-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 10px 30px rgba(29,42,36,.06)}
+.hero-card h3{margin:0 0 12px;font-size:1.05rem}
+.hero-card ol{margin:0;padding-left:20px;color:var(--muted)}
+.hero-card li{margin-bottom:8px}
+section{padding:56px 0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-intro{color:var(--muted);max-width:640px;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.alt .card{background:var(--bg)}
+.icon{width:42px;height:42px;border-radius:12px;background:#e6efe9;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:14px}
+.card h3{margin:0 0 8px;font-size:1.08rem}
+.card p{margin:0;color:var(--muted)}
+.checks{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.checks li{padding-left:30px;position:relative;color:var(--muted)}
+.checks li:before{content:"";position:absolute;left:0;top:6px;width:18px;height:18px;border-radius:50%;background:var(--green)}
+.checks li:after{content:"";position:absolute;left:6px;top:9px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.checks strong{color:var(--ink)}
+.waitlist{background:var(--green-d);color:#fff;border-radius:22px;padding:40px 32px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.waitlist p{color:#d9e6df;margin:0}
+form{display:flex;gap:10px;flex-wrap:wrap}
+label.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+input[type=email]{flex:1 1 200px;padding:13px 16px;border-radius:999px;border:1px solid #cfd8d2;font-size:1rem;min-width:0}
+.small{font-size:.85rem;margin-top:10px;color:#d9e6df}
+#form-msg{margin-top:10px;font-weight:600;min-height:1.4em}
+footer{padding:34px 0;color:var(--muted);font-size:.92rem}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+footer ul{list-style:none;display:flex;gap:18px;margin:0;padding:0}
+.note{font-size:.85rem;color:var(--muted);margin-top:26px}
+@media (max-width:820px){
+ .hero-grid,.waitlist{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr}
+ .checks{grid-template-columns:1fr}
+ .nav ul li:not(.cta){display:none}
+ .hero{padding:44px 0 36px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/"><span class="dot" aria-hidden="true"></span>Noble Health</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#routines">Daily routines</a></li>
+        <li><a href="#standards">Our standards</a></li>
+        <li class="cta"><a class="btn" href="#waitlist" style="padding:8px 16px;color:#fff">Join waitlist</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Coming soon</span>
+        <h1>Simple daily routines for everyday wellness.</h1>
+        <p class="lead">Noble Health is a new wellness brand built around small, consistent habits: hydration, movement, rest and balanced meals. We are preparing our first collection and want to share it with you first.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#waitlist">Join the waitlist</a>
+          <a class="link" href="#routines">See our routine ideas</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="A simple daily routine">
+        <h3>A simple day, step by step</h3>
+        <ol>
+          <li>Start with a glass of water</li>
+          <li>Move your body for a few minutes</li>
+          <li>Eat a balanced breakfast</li>
+          <li>Take short breaks away from screens</li>
+          <li>Wind down at the same time each night</li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <section id="routines" class="alt">
+    <div class="wrap">
+      <h2>Four pillars of a daily routine</h2>
+      <p class="section-intro">Nothing complicated. Just habits that are easy to repeat and easy to keep.</p>
+      <div class="grid">
+        <div class="card"><div class="icon" aria-hidden="true">&#128167;</div><h3>Hydration</h3><p>Keep water within reach and sip through the day instead of waiting until you feel thirsty.</p></div>
+        <div class="card"><div class="icon" aria-hidden="true">&#127939;</div><h3>Movement</h3><p>Short walks, stretching or a quick home workout. What matters most is doing something most days.</p></div>
+        <div class="card"><div class="icon" aria-hidden="true">&#127769;</div><h3>Rest</h3><p>A regular bedtime, a calm evening and fewer screens before sleep help you build a steady rhythm.</p></div>
+        <div class="card"><div class="icon" aria-hidden="true">&#129367;</div><h3>Balanced meals</h3><p>Plan simple meals with a mix of vegetables, whole grains and protein so healthy choices are easy.</p></div>
+        <div class="card"><div class="icon" aria-hidden="true">&#127807;</div><h3>Time outside</h3><p>A few minutes of fresh air and daylight during the day is a small habit that many people enjoy.</p></div>
+        <div class="card"><div class="icon" aria-hidden="true">&#128221;</div><h3>Consistency</h3><p>Pick one or two habits, track them for a week, then add more when they feel natural.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="standards">
+    <div class="wrap">
+      <h2>Our quality and transparency standards</h2>
+      <p class="section-intro">We are still preparing our first products, so here is what we commit to before anything launches.</p>
+      <ul class="checks">
+        <li><strong>Clear labels.</strong> Every product will list all ingredients and amounts on the label and on its product page.</li>
+        <li><strong>Honest claims.</strong> We only describe what a product is and how to use it. No miracle promises.</li>
+        <li><strong>Quality checks.</strong> We plan to work with manufacturers that follow recognized quality standards and will share testing details when available.</li>
+        <li><strong>Straightforward pricing.</strong> Prices, shipping and any subscription terms will be shown clearly before checkout.</li>
+        <li><strong>Easy contact.</strong> Questions are welcome any time at <a href="mailto:hello@getnoblehealth.com">hello@getnoblehealth.com</a>.</li>
+        <li><strong>Respect for your data.</strong> We only use your email for the updates you sign up for. See our <a href="privacy.html">Privacy Policy</a>.</li>
+      </ul>
+      <p class="note">Noble Health shares general wellness information only. It is not medical advice. Talk to a qualified healthcare professional about your personal health.</p>
+    </div>
+  </section>
+
+  <section id="waitlist" class="alt">
+    <div class="wrap">
+      <div class="waitlist">
+        <div>
+          <h2>Be first to hear when we launch</h2>
+          <p>Join the Noble Health waitlist for launch news and simple routine tips. No spam, and you can opt out any time.</p>
+        </div>
+        <div>
+          <form id="waitlist-form" novalidate>
+            <label class="sr" for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
+            <button class="btn" type="submit" style="background:var(--gold);color:#1d2a24">Join</button>
+          </form>
+          <p id="form-msg" role="status" aria-live="polite"></p>
+          <p class="small">By joining you agree to our <a href="privacy.html" style="color:#fff">Privacy Policy</a>. This preview form does not send or store your email yet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>&copy; 2026 Noble Health. getnoblehealth.com</div>
+    <ul>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+      <li><a href="mailto:hello@getnoblehealth.com">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var form=document.getElementById('waitlist-form');
+  var input=document.getElementById('email');
+  var msg=document.getElementById('form-msg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(input.value||'').trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){msg.textContent='Please enter a valid email address.';input.focus();return;}
+    msg.textContent='Thanks! You are on the list for Noble Health launch updates.';
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
