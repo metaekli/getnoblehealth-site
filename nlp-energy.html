@@ -36,6 +36,12 @@ window.NOBLE_CONFIG = {
   let destination = null;
   try {
     const url = new URL(config.storeUrls?.[document.body.dataset.page]);
+    // Forward the ad click id and UTM tags to the store, plus the click time (Unix ms).
+    const params = new URLSearchParams(window.location.search);
+    ['fbclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach((key) => {
+      if (params.get(key)) url.searchParams.set(key, params.get(key));
+    });
+    if (params.get('fbclid')) url.searchParams.set('nh_click_ts', Date.now());
     if (url.protocol === 'https:') destination = url.href;
   } catch {}
 
